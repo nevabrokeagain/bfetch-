@@ -619,6 +619,17 @@ static void print_debian_fetch(const struct sysinfo_fast* info) {
     OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│" NORD1 BOLD " │─────────" NORD11 "`$$b      \"-.__" NORD1 BOLD "───────────│\n");
     OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│" NORD1 BOLD " │──────────" NORD11 "`Y$$b" NORD1 BOLD "───────────────────│\n");
     OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│" NORD1 BOLD " └──────────────────────────────────┘\n");
+    OUT(RESET BOLD " │" NORD7 "██" RESET BOLD "│ " NORD12 "Distro: " NORD4 "%s\n", info->distro);
+    OUT(RESET BOLD " │" NORD8 "██" RESET BOLD "│ " NORD12 "Kernel: " NORD4 "%s\n", info->kernel);
+    OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│ " NORD15 "Uptime: " NORD4 "%s\n", info->uptime);
+    OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│ " NORD15 "WM: " NORD4 "%s\n", info->wm);
+    OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│ " NORD15 "Packages: " NORD4 "%s\n", info->packages);
+    OUT(RESET BOLD " │" NORD11 "██" RESET BOLD "│ " NORD13 "Terminal: " NORD4 "%s\n", info->terminal);
+    OUT(RESET BOLD " │" NORD12 "██" RESET BOLD "│ " NORD13 "Memory: " NORD4 "%s\n", info->memory);
+    OUT(RESET BOLD " │" NORD13 "██" RESET BOLD "│ " NORD13 "Shell: " NORD4 "%s\n", info->shell);
+    OUT(RESET BOLD " │" NORD14 "██" RESET BOLD "│ " NORD9 "CPU: " NORD4 "%s\n", info->cpu);
+    OUT(RESET BOLD " │" NORD1 "▒▒" RESET BOLD "│ " NORD9 "GPU: " NORD4 "%s\n", info->gpu);
+    OUT(RESET BOLD " └──┘" RESET "\n");
 
 }
 static void print_nixos_fetch(const struct sysinfo_fast* info) {
@@ -633,9 +644,18 @@ static void print_nixos_fetch(const struct sysinfo_fast* info) {
     OUT(RESET BOLD " │" NORD7 "██" RESET BOLD "│" NORD1 BOLD " │───────" NORD9 "\\\\" NORD10 "//" NORD9 "==" NORD10 "//" NORD9 "\\\\" NORD10 "//" NORD9 "\\\\" NORD10 "==" NORD9 "//" NORD1 BOLD "───────│\n");
     OUT(RESET BOLD " │" NORD8 "██" RESET BOLD "│" NORD1 BOLD " │─────────" NORD10 "====" NORD9 "//" NORD10 "\\\\" NORD9 "//" NORD10 "\\\\" NORD9 "====" NORD1 BOLD "─────────│\n");
     OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│" NORD1 BOLD " │──────────" NORD10 "//" NORD9 "\\\\" NORD10 "//" NORD9 "\\\\" NORD10 "//" NORD9 "\\\\" NORD1 BOLD "────────────│\n");
-    OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│" NORD1 BOLD " │──────────────────────────────────│\n");
     OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│" NORD1 BOLD " └──────────────────────────────────┘\n");
-
+    OUT(RESET BOLD " │" NORD7 "██" RESET BOLD "│ " NORD12 "Distro: " NORD4 "%s\n", info->distro);
+    OUT(RESET BOLD " │" NORD8 "██" RESET BOLD "│ " NORD12 "Kernel: " NORD4 "%s\n", info->kernel);
+    OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│ " NORD15 "Uptime: " NORD4 "%s\n", info->uptime);
+    OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│ " NORD15 "WM: " NORD4 "%s\n", info->wm);
+    OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│ " NORD15 "Packages: " NORD4 "%s\n", info->packages);
+    OUT(RESET BOLD " │" NORD11 "██" RESET BOLD "│ " NORD13 "Terminal: " NORD4 "%s\n", info->terminal);
+    OUT(RESET BOLD " │" NORD12 "██" RESET BOLD "│ " NORD13 "Memory: " NORD4 "%s\n", info->memory);
+    OUT(RESET BOLD " │" NORD13 "██" RESET BOLD "│ " NORD13 "Shell: " NORD4 "%s\n", info->shell);
+    OUT(RESET BOLD " │" NORD14 "██" RESET BOLD "│ " NORD9 "CPU: " NORD4 "%s\n", info->cpu);
+    OUT(RESET BOLD " │" NORD1 "▒▒" RESET BOLD "│ " NORD9 "GPU: " NORD4 "%s\n", info->gpu);
+    OUT(RESET BOLD " └──┘" RESET "\n");
 }
 static void print_artix_fetch(const struct sysinfo_fast* info) {
     OUT(RESET BOLD " ┌──┐" NORD1 BOLD " ┌──────────────────────────────────┐ " NORD8 BOLD "┌─────┐\n");
@@ -651,6 +671,17 @@ static void print_artix_fetch(const struct sysinfo_fast* info) {
     OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│" NORD1 BOLD " │───────" NORD8 "/" NORD7 "+++" NORD8 "/        \\" NORD9 "--" NORD7 "++++" NORD8 "\\" NORD1 BOLD "───────│\n");
     OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│" NORD1 BOLD " │──────" NORD8 "/" NORD7 "++" NORD8 "/          \\" NORD9 "--" NORD7 "+++" NORD8 "\\" NORD1 BOLD "──────│\n");
     OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│" NORD1 BOLD " └──────────────────────────────────┘\n");
+    OUT(RESET BOLD " │" NORD7 "██" RESET BOLD "│ " NORD12 "Distro: " NORD4 "%s\n", info->distro);
+    OUT(RESET BOLD " │" NORD8 "██" RESET BOLD "│ " NORD12 "Kernel: " NORD4 "%s\n", info->kernel);
+    OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│ " NORD15 "Uptime: " NORD4 "%s\n", info->uptime);
+    OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│ " NORD15 "WM: " NORD4 "%s\n", info->wm);
+    OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│ " NORD15 "Packages: " NORD4 "%s\n", info->packages);
+    OUT(RESET BOLD " │" NORD11 "██" RESET BOLD "│ " NORD13 "Terminal: " NORD4 "%s\n", info->terminal);
+    OUT(RESET BOLD " │" NORD12 "██" RESET BOLD "│ " NORD13 "Memory: " NORD4 "%s\n", info->memory);
+    OUT(RESET BOLD " │" NORD13 "██" RESET BOLD "│ " NORD13 "Shell: " NORD4 "%s\n", info->shell);
+    OUT(RESET BOLD " │" NORD14 "██" RESET BOLD "│ " NORD9 "CPU: " NORD4 "%s\n", info->cpu);
+    OUT(RESET BOLD " │" NORD1 "▒▒" RESET BOLD "│ " NORD9 "GPU: " NORD4 "%s\n", info->gpu);
+    OUT(RESET BOLD " └──┘" RESET "\n");
 
 }
 static void print_opensuse_fetch(const struct sysinfo_fast* info) {
@@ -667,6 +698,17 @@ static void print_opensuse_fetch(const struct sysinfo_fast* info) {
     OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│" NORD1 BOLD " │─────" NORD14 "'d00l'" NORD4 "    'Ok" NORD14 "xol:;.'" NORD1 BOLD "──────────│\n");
     OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│" NORD1 BOLD " │───────" NORD14 "';d00xl:^''''''^:ok00d;'" NORD1 BOLD "─────│\n");
     OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│" NORD1 BOLD " └──────────────────────────────────┘\n");
+    OUT(RESET BOLD " │" NORD7 "██" RESET BOLD "│ " NORD12 "Distro: " NORD4 "%s\n", info->distro);
+    OUT(RESET BOLD " │" NORD8 "██" RESET BOLD "│ " NORD12 "Kernel: " NORD4 "%s\n", info->kernel);
+    OUT(RESET BOLD " │" NORD9 "██" RESET BOLD "│ " NORD15 "Uptime: " NORD4 "%s\n", info->uptime);
+    OUT(RESET BOLD " │" NORD10 "██" RESET BOLD "│ " NORD15 "WM: " NORD4 "%s\n", info->wm);
+    OUT(RESET BOLD " │" NORD15 "██" RESET BOLD "│ " NORD15 "Packages: " NORD4 "%s\n", info->packages);
+    OUT(RESET BOLD " │" NORD11 "██" RESET BOLD "│ " NORD13 "Terminal: " NORD4 "%s\n", info->terminal);
+    OUT(RESET BOLD " │" NORD12 "██" RESET BOLD "│ " NORD13 "Memory: " NORD4 "%s\n", info->memory);
+    OUT(RESET BOLD " │" NORD13 "██" RESET BOLD "│ " NORD13 "Shell: " NORD4 "%s\n", info->shell);
+    OUT(RESET BOLD " │" NORD14 "██" RESET BOLD "│ " NORD9 "CPU: " NORD4 "%s\n", info->cpu);
+    OUT(RESET BOLD " │" NORD1 "▒▒" RESET BOLD "│ " NORD9 "GPU: " NORD4 "%s\n", info->gpu);
+    OUT(RESET BOLD " └──┘" RESET "\n");;
 
 }
 
@@ -783,6 +825,10 @@ static void print_fetch(const struct sysinfo_fast* info) {
     else if (info->system_type == SYSTEM_CACHYOS) print_cachyos_fetch(info);
     else if (info->system_type == SYSTEM_ENDEAVOUROS) print_endeavouros_fetch(info);
     else if (info->system_type == SYSTEM_ARCH) print_arch_fetch(info);// <-- add
+    else if (info->system_type == SYSTEM_NIXOS) print_nixos_fetch(info);
+    else if (info->system_type == SYSTEM_OPENSUSE) print_opensuse_fetch(info);
+    else if (info->system_type == SYSTEM_DEBIAN) print_debian_fetch(info);
+    else if (info->system_type == SYSTEM_ARTIX) print_artix_fetch(info);
     else print_bedrock_fetch(info);
 }
 
